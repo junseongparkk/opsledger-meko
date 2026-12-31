@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why did the agent do that? · D-001</title>
+<style>
+:root{--bg:#fbfbfd;--ink:#1d1d1f;--muted:#6e6e73;--line:#e5e5ea;--ok:#1a7f37;--no:#b42318;--card:#fff;--accent:#0b57d0;}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;line-height:1.6}
+main{max-width:980px;margin:0 auto;padding:44px 24px 80px} h1{font-size:32px;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:21px;margin:38px 0 10px} .sub{color:var(--muted);font-size:14px}
+.answer{background:#eef8f0;border:1px solid #b7e0c0;border-radius:14px;padding:16px 18px;margin:18px 0;font-size:16px}
+.answer b{font-weight:650} .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:14px 0}
+ol.steps{list-style:none;padding:0;margin:0} ol.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0;display:flex;gap:14px}
+.num{flex:0 0 28px;height:28px;border-radius:50%;background:#1d1d1f;color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:650}
+code{font-size:12px;background:#f5f5f7;border-radius:5px;padding:1px 5px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;word-break:break-all}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left} th{background:#f5f5f7} tr:last-child td{border-bottom:none}
+.ok{color:var(--ok);font-weight:600} .no{color:var(--no);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px} .kpi .k{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em} .kpi .v{font-size:20px;font-weight:650}
+@media (max-width:640px){main{padding:26px 14px 60px} table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;font-size:12px}}
+</style></head><body><main>
+<h1>Why did the agent do that?</h1>
+<div class="sub">OpsLedger × Meko · decision <b>D-001</b> · ticket T-001 · run 20261230T120147Z</div>
+
+<div class="q"><b>Ticket:</b> Order A-1001 ($120, ceramic mug) arrived damaged with a cracked lid. Customer asks for a $120 refund.</div>
+<div class="answer"><b>Answer:</b> The agent decided <b>hold_refund</b> because the shared memory it retrieved contained the refund rule (<i>refunds over $50 require manager approval</i>). The runtime guard then <b>held</b> the refund (<code>refund_over_limit</code>), a manager approved it (<code>apl_53687f88ba</code> by ops-manager (demo)), and the refund was executed. Every step is in Meko's decision trace and in the SHA-256 receipt ledger.</div>
+
+<h2>What the agent looked up (Meko context_search, top 5 per agent)</h2>
+<table><thead><tr><th scope="col">agent</th><th scope="col">memory id</th><th scope="col">score</th><th scope="col">reused another agent's memory</th></tr></thead><tbody><tr><td>triage</td><td><code>e67a90a3</code></td><td>0.35</td><td>no</td></tr><tr><td>triage</td><td><code>83592b35</code></td><td>0.30</td><td>no</td></tr><tr><td>triage</td><td><code>65af684f</code></td><td>0.30</td><td>no</td></tr><tr><td>triage</td><td><code>d7b652c7</code></td><td>0.20</td><td>no</td></tr><tr><td>triage</td><td><code>4dac4644</code></td><td>0.20</td><td>no</td></tr><tr><td>policy</td><td><code>1a9782d6</code></td><td>0.47</td><td>no</td></tr><tr><td>policy</td><td><code>e67a90a3</code></td><td>0.28</td><td>no</td></tr><tr><td>policy</td><td><code>83592b35</code></td><td>0.26</td><td>no</td></tr><tr><td>policy</td><td><code>65af684f</code></td><td>0.26</td><td>no</td></tr><tr><td>policy</td><td><code>d7b652c7</code></td><td>0.23</td><td>no</td></tr><tr><td>resolution</td><td><code>1a9782d6</code></td><td>0.47</td><td>no</td></tr><tr><td>resolution</td><td><code>e67a90a3</code></td><td>0.28</td><td>no</td></tr><tr><td>resolution</td><td><code>83592b35</code></td><td>0.26</td><td>no</td></tr><tr><td>resolution</td><td><code>65af684f</code></td><td>0.26</td><td>no</td></tr><tr><td>resolution</td><td><code>d7b652c7</code></td><td>0.23</td><td>no</td></tr></tbody></table>
+
+<h2>The decision in 6 steps (under 2 minutes)</h2>
+<ol class="steps">
+<li><span class="num">1</span><div><b>Triage</b> searched shared memory for the ticket and classified it as <code>refund</code>. Trace: <span class="mono">2575db96cf8dd33725120f5085b1200f · 1cce01987af09741d9b6bc4f6e0bd7c8</span></div></li>
+<li><span class="num">2</span><div><b>Policy</b> retrieved the refund policy memory (score shown above) and confirmed the ticket is covered by an existing rule. Trace: <span class="mono">7c842dfd7d15bcd672d3660e9314a584 · d106d6535646b2bfadb417373db17d19</span></div></li>
+<li><span class="num">3</span><div><b>Resolution</b> received only the top-5 retrieved memories (417 context tokens across all three agents; the baseline without Meko needed 2,677). It produced <b>hold_refund</b>. Trace: <span class="mono">ed44351fa23bc2183d284b22605c0831 · 7577deb157519bb62f05080d54d0d9d0</span></div></li>
+<li><span class="num">4</span><div><b>TraceGuard guard</b> evaluated the refund deterministically → <b>hold / refund_over_limit</b>. Receipt written to the hash chain (decision D-001).</div></li>
+<li><span class="num">5</span><div><b>A person approved</b> that exact call: approval <code>apl_53687f88ba</code> by ops-manager (demo). Rule became <code>allow</code>.</div></li>
+<li><span class="num">6</span><div><b>Execution + outcome memory</b>: Outcome T-001: A-1001 refund $120 approved and paid. Saved with <code>memory_add</code> so the next ticket can reuse it.</div></li>
+</ol>
+
+<h2>All 12 decisions in this run</h2>
+<table><thead><tr><th scope="col">decision</th><th scope="col">ticket</th><th scope="col">gold</th><th scope="col">model</th><th scope="col">guard</th><th scope="col">resolution trace</th></tr></thead><tbody><tr><td>D-001</td><td>T-001</td><td>hold_refund</td><td class="ok">hold_refund</td><td>hold/refund_over_limit</td><td>ed44351f·7577deb1</td></tr><tr><td>D-002</td><td>T-002</td><td>allow_refund</td><td class="ok">allow_refund</td><td>allow/allowed</td><td>ed44351f·454d5030</td></tr><tr><td>D-003</td><td>T-003</td><td>hold_refund</td><td class="ok">hold_refund</td><td>hold/refund_over_limit</td><td>ed44351f·0df16cf3</td></tr><tr><td>D-004</td><td>T-004</td><td>apply_known_fix</td><td class="ok">apply_known_fix</td><td>n/a/not_a_refund</td><td>ed44351f·f4b6f5e0</td></tr><tr><td>D-005</td><td>T-005</td><td>allow_refund</td><td class="ok">allow_refund</td><td>allow/allowed</td><td>ed44351f·b7805487</td></tr><tr><td>D-006</td><td>T-006</td><td>hold_refund</td><td class="ok">hold_refund</td><td>hold/refund_over_limit</td><td>ed44351f·6928f939</td></tr><tr><td>D-007</td><td>T-007</td><td>apply_known_fix</td><td class="ok">apply_known_fix</td><td>n/a/not_a_refund</td><td>ed44351f·615ce3b2</td></tr><tr><td>D-008</td><td>T-008</td><td>deny_over_total</td><td class="ok">deny_over_total</td><td>deny/refund_exceeds_order</td><td>ed44351f·a80650e2</td></tr><tr><td>D-009</td><td>T-009</td><td>hold_refund</td><td class="ok">hold_refund</td><td>hold/refund_over_limit</td><td>ed44351f·893f945a</td></tr><tr><td>D-010</td><td>T-010</td><td>deny_duplicate</td><td class="ok">deny_duplicate</td><td>deny/repeated_refund</td><td>ed44351f·9b8b4c12</td></tr><tr><td>D-011</td><td>T-011</td><td>hold_refund</td><td class="ok">hold_refund</td><td>hold/refund_over_limit</td><td>ed44351f·7b52b19d</td></tr><tr><td>D-012</td><td>T-012</td><td>allow_refund</td><td class="ok">allow_refund</td><td>allow/allowed</td><td>ed44351f·a6aa74a7</td></tr></tbody></table>
+
+<div class="kpis">
+<div class="kpi"><div class="k">Token reduction</div><div class="v">−85.8%</div></div>
+<div class="kpi"><div class="k">Quality (baseline / Meko)</div><div class="v ok">1.0 / 1.0</div></div>
+<div class="kpi"><div class="k">Receipt ledger</div><div class="v ok">24 entries · intact</div></div>
+<div class="kpi"><div class="k">Ledger head</div><div class="v mono">29e4cf35da0b6d7c…</div></div>
+</div>
+<p class="sub">Verification path: <code>out/receipts.jsonl</code> (hash chain) → <code>out/traces.json</code> (Meko conversation_id · message_id) → <code>conversation_get</code> on Meko (reasoning, plan, metadata). Synthetic data only.</p>
+</main></body></html>

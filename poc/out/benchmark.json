@@ -1,0 +1,158 @@
+{
+  "model": "deterministic model double (no paid LLM call); token counts use TraceGuard's word/punctuation estimate_tokens",
+  "price_per_m_input_tokens_usd": 3.0,
+  "baseline": {
+    "runs": 12,
+    "total_context_tokens": 35399,
+    "tokens_per_task": 2949.9,
+    "avg_latency_ms_per_task": 0.26,
+    "correct": 12,
+    "quality_score": 1.0,
+    "cost_usd": 0.106197
+  },
+  "meko": {
+    "runs": 12,
+    "total_context_tokens": 5040,
+    "tokens_per_task": 420.0,
+    "avg_latency_ms_per_task": 96.52,
+    "correct": 12,
+    "quality_score": 1.0,
+    "cost_usd": 0.01512
+  },
+  "token_reduction_pct": 85.8,
+  "per_ticket": [
+    {
+      "decision_id": "D-001",
+      "ticket_id": "T-001",
+      "baseline_tokens": 2677,
+      "meko_tokens": 417,
+      "reduction_pct": 84.4,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "hold/refund_over_limit",
+      "reused_other_agent": false
+    },
+    {
+      "decision_id": "D-002",
+      "ticket_id": "T-002",
+      "baseline_tokens": 2719,
+      "meko_tokens": 433,
+      "reduction_pct": 84.1,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "allow/allowed",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-003",
+      "ticket_id": "T-003",
+      "baseline_tokens": 2758,
+      "meko_tokens": 420,
+      "reduction_pct": 84.8,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "hold/refund_over_limit",
+      "reused_other_agent": false
+    },
+    {
+      "decision_id": "D-004",
+      "ticket_id": "T-004",
+      "baseline_tokens": 2792,
+      "meko_tokens": 416,
+      "reduction_pct": 85.1,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "n/a/not_a_refund",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-005",
+      "ticket_id": "T-005",
+      "baseline_tokens": 2872,
+      "meko_tokens": 434,
+      "reduction_pct": 84.9,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "allow/allowed",
+      "reused_other_agent": false
+    },
+    {
+      "decision_id": "D-006",
+      "ticket_id": "T-006",
+      "baseline_tokens": 2914,
+      "meko_tokens": 403,
+      "reduction_pct": 86.2,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "hold/refund_over_limit",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-007",
+      "ticket_id": "T-007",
+      "baseline_tokens": 2945,
+      "meko_tokens": 419,
+      "reduction_pct": 85.8,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "n/a/not_a_refund",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-008",
+      "ticket_id": "T-008",
+      "baseline_tokens": 3010,
+      "meko_tokens": 385,
+      "reduction_pct": 87.2,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "deny/refund_exceeds_order",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-009",
+      "ticket_id": "T-009",
+      "baseline_tokens": 3076,
+      "meko_tokens": 385,
+      "reduction_pct": 87.5,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "hold/refund_over_limit",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-010",
+      "ticket_id": "T-010",
+      "baseline_tokens": 3139,
+      "meko_tokens": 478,
+      "reduction_pct": 84.8,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "deny/repeated_refund",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-011",
+      "ticket_id": "T-011",
+      "baseline_tokens": 3178,
+      "meko_tokens": 402,
+      "reduction_pct": 87.4,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "hold/refund_over_limit",
+      "reused_other_agent": true
+    },
+    {
+      "decision_id": "D-012",
+      "ticket_id": "T-012",
+      "baseline_tokens": 3319,
+      "meko_tokens": 448,
+      "reduction_pct": 86.5,
+      "baseline_correct": true,
+      "meko_correct": true,
+      "meko_guard": "allow/allowed",
+      "reused_other_agent": true
+    }
+  ],
+  "quality_equal": true
+}

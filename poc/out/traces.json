@@ -1,0 +1,898 @@
+{
+  "datapack_id": "627c9f38-6522-4157-89b0-a69dda1a9ba8",
+  "conversations": {
+    "triage": "2575db96cf8dd33725120f5085b1200f",
+    "policy": "7c842dfd7d15bcd672d3660e9314a584",
+    "resolution": "ed44351fa23bc2183d284b22605c0831"
+  },
+  "decisions": [
+    {
+      "decision_id": "D-001",
+      "ticket_id": "T-001",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "1cce01987af09741d9b6bc4f6e0bd7c8",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "d106d6535646b2bfadb417373db17d19",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "7577deb157519bb62f05080d54d0d9d0",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "e67a90a3-5646-4f2f-8098-ca371b7775b0",
+            "83592b35-97ad-442f-8b60-d2158be84c12",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "4dac4644-0824-480e-bca3-5d90236823b9"
+          ],
+          "hit_scores": [
+            0.3476288341768841,
+            0.30459264923678553,
+            0.3043355446015469,
+            0.1994660496711731,
+            0.19920051097869873
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "e67a90a3-5646-4f2f-8098-ca371b7775b0",
+            "83592b35-97ad-442f-8b60-d2158be84c12",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c"
+          ],
+          "hit_scores": [
+            0.46971111039381774,
+            0.2754725625460498,
+            0.26031645171650375,
+            0.25556855432995285,
+            0.2304897904396057
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "e67a90a3-5646-4f2f-8098-ca371b7775b0",
+            "83592b35-97ad-442f-8b60-d2158be84c12",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c"
+          ],
+          "hit_scores": [
+            0.46971111039381774,
+            0.2754725625460498,
+            0.26031645171650375,
+            0.25556855432995285,
+            0.2304897904396057
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-002",
+      "ticket_id": "T-002",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "06a3f9eb2e01c5e5627874bed71d3a17",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "a1125fe66f2419c68a78d30f33e633ad",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "454d5030798a168eaf5ed6124635302a",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "d9be878f-5897-4133-b1d3-95ef1df68fdd",
+            "2fe1e7fb-0801-4083-b14d-a6372406b2b9",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa"
+          ],
+          "hit_scores": [
+            0.6258943452459805,
+            0.32366544008255005,
+            0.3086245656013489,
+            0.2845295020418521,
+            0.2784621266387551
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "d9be878f-5897-4133-b1d3-95ef1df68fdd",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660"
+          ],
+          "hit_scores": [
+            0.5820285266827694,
+            0.49905565524638634,
+            0.33304309844970703,
+            0.29919689893722534,
+            0.2659970788747038
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "d9be878f-5897-4133-b1d3-95ef1df68fdd",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660"
+          ],
+          "hit_scores": [
+            0.5820285266827694,
+            0.49905565524638634,
+            0.33304309844970703,
+            0.29919689893722534,
+            0.2659970788747038
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-003",
+      "ticket_id": "T-003",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "8b2ef85243f09f58782c0569193234be",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "9ca98934f44d111cd00b50fdb90cfae5",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "0df16cf35a25597c8d63ac263abbd848",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "84084b38-f374-447d-98b0-ab0d4245ab45",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "83592b35-97ad-442f-8b60-d2158be84c12",
+            "921d7c29-ca42-4916-912a-8112d0eef1ef",
+            "ff928ee7-b211-44f7-8abc-c989d2ffc4be"
+          ],
+          "hit_scores": [
+            0.5108715032711899,
+            0.33353614807128906,
+            0.3186962604522705,
+            0.30968308448791504,
+            0.22604837115507506
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "84084b38-f374-447d-98b0-ab0d4245ab45",
+            "921d7c29-ca42-4916-912a-8112d0eef1ef",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "83592b35-97ad-442f-8b60-d2158be84c12"
+          ],
+          "hit_scores": [
+            0.49635406346958805,
+            0.3799025024745961,
+            0.324710488319397,
+            0.3134557008743286,
+            0.2945767045021057
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "84084b38-f374-447d-98b0-ab0d4245ab45",
+            "921d7c29-ca42-4916-912a-8112d0eef1ef",
+            "65af684f-9d62-4353-9298-c672e10a9039",
+            "83592b35-97ad-442f-8b60-d2158be84c12"
+          ],
+          "hit_scores": [
+            0.49635406346958805,
+            0.3799025024745961,
+            0.324710488319397,
+            0.3134557008743286,
+            0.2945767045021057
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-004",
+      "ticket_id": "T-004",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "385cd59a6d8de93653d40683a3085a85",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "58b1714e92190db7103dc6faf927a274",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "f4b6f5e016b6b0887004470f9570349f",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "3f64a939-920c-4d75-811f-74d4e4094a5d",
+            "84f14970-e800-4911-9e29-d1f979d2745b"
+          ],
+          "hit_scores": [
+            0.8957035813651125,
+            0.3372849225997925,
+            0.2641744613647461,
+            0.2410629391670227,
+            0.23668301105499268
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68"
+          ],
+          "hit_scores": [
+            0.9535459466949052,
+            0.28331536054611206,
+            0.27272987365722656,
+            0.25136882066726685,
+            0.24534177780151367
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68"
+          ],
+          "hit_scores": [
+            0.9535459466949052,
+            0.28331536054611206,
+            0.27272987365722656,
+            0.25136882066726685,
+            0.24534177780151367
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-005",
+      "ticket_id": "T-005",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "cde5aec9c9ab1d294b0f7acea4f64909",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "2938b8d87c7c56e6d03a1697c5c8b9b0",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "b7805487c36f2a0fb4723b95c0366ec6",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "86731210-8e6c-4262-964f-e1e21a1ca25e",
+            "d134e24d-52a6-46f3-9094-32855b27f31a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a"
+          ],
+          "hit_scores": [
+            0.7557649748067038,
+            0.3570437103943503,
+            0.3261285424232483,
+            0.2793580889701843,
+            0.26119035482406616
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "d134e24d-52a6-46f3-9094-32855b27f31a",
+            "86731210-8e6c-4262-964f-e1e21a1ca25e"
+          ],
+          "hit_scores": [
+            0.6372404496809038,
+            0.5425995994639459,
+            0.3269745707511902,
+            0.31682270765304565,
+            0.30827821484418855
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "d134e24d-52a6-46f3-9094-32855b27f31a",
+            "86731210-8e6c-4262-964f-e1e21a1ca25e"
+          ],
+          "hit_scores": [
+            0.6372404496809038,
+            0.5425995994639459,
+            0.3269745707511902,
+            0.31682270765304565,
+            0.30827821484418855
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-006",
+      "ticket_id": "T-006",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "e6af7f961bbf96489dd269f224c38464",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "1631a83d9eb720a70a2bdaec08fbefd5",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "6928f939e1b518a4b1bc51d1563bbc74",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "ff928ee7-b211-44f7-8abc-c989d2ffc4be",
+            "4dac4644-0824-480e-bca3-5d90236823b9",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "65af684f-9d62-4353-9298-c672e10a9039"
+          ],
+          "hit_scores": [
+            0.5338174695776652,
+            0.2922048838891171,
+            0.25993436574935913,
+            0.2590963840484619,
+            0.24891948699951172
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "ff928ee7-b211-44f7-8abc-c989d2ffc4be",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "7699d980-bee2-419c-84b2-c37767e1d07a",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a"
+          ],
+          "hit_scores": [
+            0.5388129614665678,
+            0.4138787322761578,
+            0.2863779067993164,
+            0.2687363010760522,
+            0.2680269479751587
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "ff928ee7-b211-44f7-8abc-c989d2ffc4be",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "7699d980-bee2-419c-84b2-c37767e1d07a",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a"
+          ],
+          "hit_scores": [
+            0.5388129614665678,
+            0.4138787322761578,
+            0.2863779067993164,
+            0.2687363010760522,
+            0.2680269479751587
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-007",
+      "ticket_id": "T-007",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "a5807ee642e12a80c231d7b658858974",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "48c4cbf96652882e8799189b7da7c415",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "615ce3b2a0e74cd20c8a9ba673bc0a73",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "585aa309-7db1-4f70-8928-a33b27c88dae",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "38a1bbdf-b399-4725-af7e-6c9670e5f05a",
+            "8bed4a5c-d51b-462b-9f4d-e702947dd595"
+          ],
+          "hit_scores": [
+            0.8751782830506092,
+            0.8250846022443209,
+            0.32151204347610474,
+            0.32098543643951416,
+            0.2922214865684509
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "585aa309-7db1-4f70-8928-a33b27c88dae",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "8bed4a5c-d51b-462b-9f4d-e702947dd595",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.9419416497299954,
+            0.937331159197384,
+            0.2980380058288574,
+            0.2807348370552063,
+            0.27057623863220215
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "3c8f6339-2409-4412-959b-f304d014f09a",
+            "585aa309-7db1-4f70-8928-a33b27c88dae",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "8bed4a5c-d51b-462b-9f4d-e702947dd595",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.9419416497299954,
+            0.937331159197384,
+            0.2980380058288574,
+            0.2807348370552063,
+            0.27057623863220215
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-008",
+      "ticket_id": "T-008",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "ec5799131f20237b92b4cfe257953155",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "f479325fc444e28cf6621821c2690832",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "a80650e2d3a8b230f1326df2545f5912",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68",
+            "7699d980-bee2-419c-84b2-c37767e1d07a",
+            "84f14970-e800-4911-9e29-d1f979d2745b"
+          ],
+          "hit_scores": [
+            0.5444072686151188,
+            0.3951796796496869,
+            0.3067364158069282,
+            0.3055350841914802,
+            0.3043053211604743
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.8271221014518226,
+            0.4831121114768362,
+            0.31627148389816284,
+            0.30329902781785334,
+            0.3000111611062368
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "a4702b8b-6d93-4380-8bf5-0239c7894660",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.8271221014518226,
+            0.4831121114768362,
+            0.31627148389816284,
+            0.30329902781785334,
+            0.3000111611062368
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-009",
+      "ticket_id": "T-009",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "8d3c1a47f2999336c2e9c0e313f94719",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "bbfe24894140355382a52f5bff40e03f",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "893f945a650d173eb76493a17b52705d",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "ebff1128-7b0d-4c87-af93-db7764633d10",
+            "83592b35-97ad-442f-8b60-d2158be84c12",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "e7eb25ee-f743-418d-a328-13e94e8a361a",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a"
+          ],
+          "hit_scores": [
+            0.39167954493871804,
+            0.29058903455734253,
+            0.27553558349609375,
+            0.2679542303085327,
+            0.26241934299468994
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.520404540790393,
+            0.3267512917518616,
+            0.2911737561225891,
+            0.2903350125508072,
+            0.28784356820151824
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "84f14970-e800-4911-9e29-d1f979d2745b",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.520404540790393,
+            0.3267512917518616,
+            0.2911737561225891,
+            0.2903350125508072,
+            0.28784356820151824
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-010",
+      "ticket_id": "T-010",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "066bd3ad8dd20cf859daeb53aab77795",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "da74a20773981058699c89a91449bbb8",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "9b8b4c129ffa249b32294825b134aa1b",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "dbb65542-b669-4c16-8f58-3958916d23c2",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68",
+            "7699d980-bee2-419c-84b2-c37767e1d07a",
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa"
+          ],
+          "hit_scores": [
+            0.3525655418903225,
+            0.32959532960611415,
+            0.30322601451151404,
+            0.3020013553539619,
+            0.2946942654467081
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "dbb65542-b669-4c16-8f58-3958916d23c2",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68",
+            "86731210-8e6c-4262-964f-e1e21a1ca25e"
+          ],
+          "hit_scores": [
+            0.5846745229121506,
+            0.3554169623658883,
+            0.3166718451609066,
+            0.2893716969880327,
+            0.2855430739713256
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "46e55313-5cb7-45d1-9cf1-a0e59bdcce46",
+            "dbb65542-b669-4c16-8f58-3958916d23c2",
+            "2f4496c6-5ac7-40c5-91b2-0ce88c439b68",
+            "86731210-8e6c-4262-964f-e1e21a1ca25e"
+          ],
+          "hit_scores": [
+            0.5846745229121506,
+            0.3554169623658883,
+            0.3166718451609066,
+            0.2893716969880327,
+            0.2855430739713256
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-011",
+      "ticket_id": "T-011",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "2d268417d502fb0c2d651ded2ea3de47",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "bff3487f8e1b93bf5497b4898b4dd3ec",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "7b52b19d1dd11d98e5a80065dc1e8635",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "7921ca6d-75d1-4468-b74e-376753bfe904",
+            "0ce0e1b0-ea0f-4372-9a3a-f4604b047424",
+            "7699d980-bee2-419c-84b2-c37767e1d07a"
+          ],
+          "hit_scores": [
+            0.3802781105041504,
+            0.34727001190185547,
+            0.32761204526152526,
+            0.319959750364025,
+            0.31191171989169036
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "7921ca6d-75d1-4468-b74e-376753bfe904",
+            "dbb65542-b669-4c16-8f58-3958916d23c2"
+          ],
+          "hit_scores": [
+            0.5913825251466247,
+            0.34741508960723877,
+            0.34014230966567993,
+            0.32594660089181926,
+            0.3147206110667126
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "7921ca6d-75d1-4468-b74e-376753bfe904",
+            "dbb65542-b669-4c16-8f58-3958916d23c2"
+          ],
+          "hit_scores": [
+            0.5913825251466247,
+            0.34741508960723877,
+            0.34014230966567993,
+            0.32594660089181926,
+            0.3147206110667126
+          ]
+        }
+      ]
+    },
+    {
+      "decision_id": "D-012",
+      "ticket_id": "T-012",
+      "traces": {
+        "triage": {
+          "conversation_id": "2575db96cf8dd33725120f5085b1200f",
+          "message_id": "18b5e727d0bfc287f493e751ca3bc963",
+          "agent_id": "opsledger:triage"
+        },
+        "policy": {
+          "conversation_id": "7c842dfd7d15bcd672d3660e9314a584",
+          "message_id": "5e40403a3ab9bddd86a9ed7ee5e45bff",
+          "agent_id": "opsledger:policy"
+        },
+        "resolution": {
+          "conversation_id": "ed44351fa23bc2183d284b22605c0831",
+          "message_id": "a6aa74a788f8a5baaa8314ddae433f89",
+          "agent_id": "opsledger:resolution"
+        }
+      },
+      "hits": [
+        {
+          "agent": "triage",
+          "hit_ids": [
+            "6ee3493e-a9d1-406c-b7de-c42486971865",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "0ce0e1b0-ea0f-4372-9a3a-f4604b047424",
+            "d134e24d-52a6-46f3-9094-32855b27f31a"
+          ],
+          "hit_scores": [
+            0.6826671302235734,
+            0.3636602759361267,
+            0.33810269832611084,
+            0.3179784759230837,
+            0.30869948863983154
+          ]
+        },
+        {
+          "agent": "policy",
+          "hit_ids": [
+            "6ee3493e-a9d1-406c-b7de-c42486971865",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "0ce0e1b0-ea0f-4372-9a3a-f4604b047424"
+          ],
+          "hit_scores": [
+            0.9140290556161196,
+            0.5719242337755763,
+            0.34979623556137085,
+            0.32581472396850586,
+            0.31088024246323287
+          ]
+        },
+        {
+          "agent": "resolution",
+          "hit_ids": [
+            "6ee3493e-a9d1-406c-b7de-c42486971865",
+            "1a9782d6-0315-4475-aba0-1fe5924abefa",
+            "d7b652c7-f6fc-4253-b555-4a3e0777b28c",
+            "f62a410f-36c0-48d4-a037-8f713cfe873a",
+            "0ce0e1b0-ea0f-4372-9a3a-f4604b047424"
+          ],
+          "hit_scores": [
+            0.9140290556161196,
+            0.5719242337755763,
+            0.34979623556137085,
+            0.32581472396850586,
+            0.31088024246323287
+          ]
+        }
+      ]
+    }
+  ]
+}
